@@ -1,0 +1,14 @@
+header {
+  background-color: #111;
+  color: #fff;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 100px; /* espaço por causa do header fixo */
+}
